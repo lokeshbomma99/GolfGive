@@ -3,9 +3,7 @@ const nextConfig = {
   /* config options here */
   reactStrictMode: true,
   experimental: {
-    turbopack: {
-      root: '.',
-    },
+    // Only add valid experimental keys here if needed
   },
 };
 

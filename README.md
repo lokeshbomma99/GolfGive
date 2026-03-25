@@ -26,7 +26,7 @@ GolfGive is a premium, high-end platform that combines the passion for golf with
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/lokeshbomma99/GolfGive.git
+git clone https://github.com/lokeshbomma12345-droid/GolfGive_.git
 cd GolfGive
 ```
 
